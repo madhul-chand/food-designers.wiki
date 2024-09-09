@@ -12,12 +12,15 @@ Based on the user research insights, we determine the requirements for our desig
 * Let users share their recipes on the device, which other users can discover. 
 * Integrate social features that allow users to follow, save, and share content easily.
 * Also, you can comment, rate, and provide feedback.
+
 **Accessibility**
 * Include step-by-step guides, images, and video tutorials to enhance the user experience, especially for those who prefer visual instructions.
 * Offer optional live cooking sessions or recorded tutorials for real-time guidance and engagement.
+
 **Meal planning**
 * Include features for meal planning that align with user groups' schedules, providing options for batch cooking, meal prepping, and storing meals.
 * Suggest recipes that can be prepared and reheated in advance, focusing on maintaining freshness and variety.
+
 **Personalisation & customisation**
 * Cultural and dietary preference
 * People would love to make food from their cultural background

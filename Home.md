@@ -5,8 +5,6 @@ Our initial concept is to create a platform that unites university students thro
 
 You can have a look at our progress from the drive **[FoodDesigners]**(https://drive.google.com/drive/folders/1qBYEgtZqDNgCb_lE2T_slysclroE2y5N?usp=sharing)
 
-***
-
 ## Design Requirements
 Based on the user research insights, we determine the requirements for our design:
 

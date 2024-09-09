@@ -8,17 +8,17 @@ You can have a look at our progress from the drive **[FoodDesigners]**(https://d
 ## Design Requirements
 Based on the user research insights, we determine the requirements for our design:
 
-### Share and search recipes
+**Share and search recipes**
 * Let users share their recipes on the device, which other users can discover. 
 * Integrate social features that allow users to follow, save, and share content easily.
 * Also, you can comment, rate, and provide feedback.
-### Accessibility
+**Accessibility**
 * Include step-by-step guides, images, and video tutorials to enhance the user experience, especially for those who prefer visual instructions.
 * Offer optional live cooking sessions or recorded tutorials for real-time guidance and engagement.
-### Meal planning
+**Meal planning**
 * Include features for meal planning that align with user groups' schedules, providing options for batch cooking, meal prepping, and storing meals.
 * Suggest recipes that can be prepared and reheated in advance, focusing on maintaining freshness and variety.
-### Personalisation & customisation
+**Personalisation & customisation**
 * Cultural and dietary preference
 * People would love to make food from their cultural background
 * Some people would also love to create new cuisine to explore other cultures

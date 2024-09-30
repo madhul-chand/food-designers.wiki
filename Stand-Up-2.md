@@ -1,19 +1,28 @@
 # Refined Solution
 Our current solution consists of a community pantry and a small display on the kitchen table.
 
-The feedback we got on Week 9 (before midbreak) on our ideas is as follows:
-* Reflect on our user research.
-* Specify the problem space.
-> * Food waste/storage management → Ingredients close to expired = **minimise food waste.**
-> * Time-consuming/access to ingredients → Pick directly from the pantry = **saving time.**
-* Specify the characteristics of the users.
-> * International students in the UQRes → use the shared kitchen and don’t have a kitchen in their room.
-* Define the social and mobile computing, and include justification for your decision.
-> * Community pantry storage
-> * Display in kitchen
-> > * All of our interview participants mentioned that it would be helpful for them because it can be used directly in the kitchen.
-> > * To minimise storage space on users’ mobile phones (no data yet).
+## Feedback
+The feedback we got on Week 9 (before mid-break) on our ideas is as follows:
 
+Reflect on our user research.
+Specify the problem space.
+> Food waste/storage management → Ingredients close to expired = **minimise food waste.**
+
+> Time-consuming/access to ingredients → Pick directly from the pantry = **saving time.**
+
+Specify the characteristics of the users.
+> International students in the UQRes → use the shared kitchen and don’t have a kitchen in their room.
+
+Define the social and mobile computing, and include justification for your decision.
+> Community pantry storage
+
+> Display in kitchen
+
+> > All of our interview participants mentioned that it would be helpful for them because it can be used directly in the kitchen.
+
+> > To minimise storage space on users’ mobile phones (no data yet).
+
+## Location Framework
 We use the Location framework introduced during Studio Week 9 to refine and detail our solution.
 [Here](https://docs.google.com/document/d/1NhuLAby4ADQih2NzdFvhCGkF7EZf4wGoFzHgT2VvxwU/edit?usp=sharing) is our discussion and reflection based on the framework.
 # Conceptual Design

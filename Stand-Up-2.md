@@ -31,6 +31,10 @@ For the activity of picking ingredients in the Community Pantry:
 
 [Click here](https://drive.google.com/file/d/1ImyOp_-h3L-ZK9PBK-hdZaEoGZ6_WmNf/view?usp=drive_link)
 ## Initial Sketches
+We create a sketch of our display interface and develop it into a Lo-Fi prototype on Figma. 
+
+We also include the interactivity function for the initial user test.
+The Figma link is [here.](https://www.figma.com/design/E4nJzImR3yVPPPlH3uEiyU/DECO3500-FoodDesigners?node-id=44-99&t=pu0C9nvA1JNoX9nC-1)
 ## Initial User Test
 ### User Test Protocol
 One aspect that needs to be presented during Stand Up 2 is findings from prototype evaluations conducted with users (or suitable proxies).
@@ -44,7 +48,7 @@ We will use design walkthroughs and think-aloud in this early stage.
 3. Briefly describe this evaluation session. Inform them that their data will be anonymous and used for this course only.
 4. Present the Figma prototype.
 5. Prompt the user that they’re an international student living in a student accommodation with a communal kitchen area and that they frequently do meal plans.
-6. Ask them to complete the tasks in “Design Walkthrough” while simultaneously doing “Think Aloud.”
+6. Ask them to complete the “Design Walkthrough” tasks while simultaneously doing “Think Aloud.”
 7. Remember to observe the users’ interaction with our prototype. Record everything (by your personal notes/audio record).
 8. After finishing all tasks, ask the “Follow-up Questions”. Record this as well.
 9. Conclude this session. Thank them for the time and insights.

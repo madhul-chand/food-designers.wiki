@@ -20,11 +20,16 @@ We use the Location framework introduced during Studio Week 9 to refine and deta
 Our design focuses on learning more about the cooking habits of International students living in student accommodation with shared kitchen facilities. In this design, we used i) a community pantry to store ingredients and ii) a small display on the kitchen table to access the cooking recipe and check the available ingredients in the pantry.
 ## Interaction Flow
 For the Table Display:
-![Interaction Flow on Table Display](https://drive.google.com/file/d/1yfKlUChbMFScMvEp5bbmDfPcu96PasjE/view?usp=drive_link)
+
+[Click here](https://drive.google.com/file/d/1yfKlUChbMFScMvEp5bbmDfPcu96PasjE/view?usp=drive_link)
+
 For the activity of storing ingredients in the Community Pantry:
-![Interaction Flow for Storing in Community Pantry](https://drive.google.com/file/d/1UjIWXsqeVWpGWGkaS0LSKmebA7np4y9A/view?usp=drive_link)
+
+[Click here](https://drive.google.com/file/d/1UjIWXsqeVWpGWGkaS0LSKmebA7np4y9A/view?usp=drive_link)
+
 For the activity of picking ingredients in the Community Pantry:
-![Interaction Flow for Picking in Community Pantry](https://drive.google.com/file/d/1ImyOp_-h3L-ZK9PBK-hdZaEoGZ6_WmNf/view?usp=drive_link)
+
+[Click here](https://drive.google.com/file/d/1ImyOp_-h3L-ZK9PBK-hdZaEoGZ6_WmNf/view?usp=drive_link)
 ## Initial Sketches
 ## Initial User Test
 ### User Test Protocol
@@ -52,13 +57,21 @@ We provide some tasks for participants to try out:
 3. Prompt the participant as in our domain
 4. Ask the participants to try the following tasks:
 > On the small display on the kitchen table:
+
 > > Select recipe
+
 > > Input ingredients
+
 > > Check ingredients
+
 > > Check on pantry
+
 > > Read recipe
+
 > On the community pantry:
+
 > > Store ingredients
+
 > > Pick up ingredients
 
 **Think Aloud**

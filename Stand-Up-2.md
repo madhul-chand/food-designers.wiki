@@ -15,21 +15,16 @@ The feedback we got on Week 9 (before midbreak) on our ideas is as follows:
 > > * To minimise storage space on users’ mobile phones (no data yet).
 
 We use the Location framework introduced during Studio Week 9 to refine and detail our solution.
+[Here](https://docs.google.com/document/d/1NhuLAby4ADQih2NzdFvhCGkF7EZf4wGoFzHgT2VvxwU/edit?usp=sharing) is our discussion and reflection based on the framework.
 # Conceptual Design
 ## Overview
 Our design focuses on learning more about the cooking habits of International students living in student accommodation with shared kitchen facilities. In this design, we used i) a community pantry to store ingredients and ii) a small display on the kitchen table to access the cooking recipe and check the available ingredients in the pantry.
 ## Interaction Flow
-For the Table Display:
+The interaction flow for [Display on the Kitchen Table](https://drive.google.com/file/d/1yfKlUChbMFScMvEp5bbmDfPcu96PasjE/view?usp=drive_link).
 
-[Click here](https://drive.google.com/file/d/1yfKlUChbMFScMvEp5bbmDfPcu96PasjE/view?usp=drive_link)
+The interaction flow for the activity of [storing ingredients in the Community Pantry](https://drive.google.com/file/d/1UjIWXsqeVWpGWGkaS0LSKmebA7np4y9A/view?usp=drive_link).
 
-For the activity of storing ingredients in the Community Pantry:
-
-[Click here](https://drive.google.com/file/d/1UjIWXsqeVWpGWGkaS0LSKmebA7np4y9A/view?usp=drive_link)
-
-For the activity of picking ingredients in the Community Pantry:
-
-[Click here](https://drive.google.com/file/d/1ImyOp_-h3L-ZK9PBK-hdZaEoGZ6_WmNf/view?usp=drive_link)
+The interaction flow for the activity of [picking ingredients in the Community Pantry](https://drive.google.com/file/d/1ImyOp_-h3L-ZK9PBK-hdZaEoGZ6_WmNf/view?usp=drive_link).
 ## Initial Sketches
 We create a sketch of our display interface and develop it into a Lo-Fi prototype on Figma. 
 

@@ -80,12 +80,18 @@ Considering the user research results, we were determined with our current desig
 
 ![Initial sketch on our design](https://github.com/madhul-chand/food-designers/blob/main/wiki_images/Initial%20sketch.png)
 
-## Feedback
+## Feedback from Tutor
 The main feedback is on our design's social and mobile concepts and how the domain was too broad for us to solve. We reflected on the input and resulted on these points:
 * We need to emphasise the mobile concept more. For example, the design should provide interaction connected to the "kitchen."
 * Social concepts for international university students might be beyond traditional social media (interaction like, comment, and share content).
 * Focusing on the entire user experience, not just individual elements, is crucial. Also, consider how the data can be entered into/stored in the system to proceed to the next task. Since the expectation is to provide experience, hardcode is acceptable.
 * Try to minimise the touch-and-tap interaction. Enhance the interaction beyond traditional interaction.
+
+## Action Plan
+Based on the feedback, we need to:
+1. Reflect on the tutor’s feedback
+1. Refine the ideas based on the feedback and our user research (but it’s possible if we don’t have the data, we can just ask the users again for validation)
+1. Discuss refined ideas. Then we can continue to the design requirement, nonfunctional and functional prototypes, and user evaluation for Week 10.
 
 ***
 # Stand Up 2: Design and Evaluation
@@ -211,3 +217,91 @@ In summary, the key findings of our initial user test are:
 * Regarding improvements, users proposed having three types of storage—room temp, fridge, and freezer—and suggested a quality control system for pantry items. 
 * Users recommended clearer expiration alerts and confirmation screens when storing or taking ingredients to avoid confusion and ensure accurate pantry management.
 These insights will help refine the design to make it more intuitive and user-friendly.
+
+## Feedback from Tutor
+Based on our current idea and progress, we received feedback as follows:
+* It’s okay to use simulation, but it is not 100% functional or a finished product.
+* Consider using social computing to detect sharing activities, such as the responsibility of pantry management (i.e., organising the storage and cleaning).
+* It’ll be good to have another test on the social concept. It can be done after the tradeshow, although it is better to do it before it.
+
+## Action Plan
+We intend to accommodate the feedback from Tutor and our users by refining our ideas.
+
+### Refined the Design Concept
+Instead of using a multiscreen on the kitchen table and the pantry, we will focus on one display on the kitchen table and attach a sensor in the pantry. Both objects are being connected in the system to share the database of ingredients available in the pantry.
+
+### Refined the Design Requirement
+Share and Discover Recipes:
+* Users can share their recipes, which other users can access.
+* Users can also save the recipes they like to make later
+* Building a community-oriented cooking space where students can learn from each other's culinary experiences
+Pantry and Ingredient Management:
+* Let users add and manage ingredients using the kitchen display, including details like quantity and expiration dates.
+* Users can “pick ingredients” from the display to select what they need, and the system will automatically update the pantry.
+* Add a “store ingredients” page where users can quickly input new items.
+* Include a “Check Your Cart” option to see selected ingredients before confirming.
+Access Control for Communal Pantry:
+* Users access the communal pantry by tapping their room card, ensuring only authorised users can use it.
+* Use a colour detection system to simulate the card tap, creating a fun and secure way to access the pantry.
+* Keep accurate records of ingredients added or taken from the pantry.
+Personalization and Customization:
+* Let users customise their experience based on their diet and cultural preferences, like vegan or gluten-free options.
+* Users can enter specific ingredients they have, and the system will suggest recipes that use those items.
+* Allow users to save their favourite recipes and create personal meal plans.
+Real-Time Inventory Management:
+* Ensure that the pantry updates when users add or pick ingredients in real-time.
+* Show alerts for items that will expire soon to reduce waste.
+* Include options for different storage types like room temperature, fridge, and freezer.
+User-Friendly Design:
+* Make the design easy to use on a touch-screen display in the kitchen.
+* Use a clean and welcoming look with clear buttons and icons.
+* Guide users smoothly through tasks like picking or storing ingredients.
+
+### Building Prototype
+**Initial stage**
+In the initial version of PantryShare, our goal was to establish a platform where students could exchange their favourite recipes, allowing them to explore new dishes easily. We aimed to unite the community through food, allowing everyone to discover various cuisines and share their cooking experiences.
+
+The concept was to set up a digital display in the shared kitchen where users could easily browse recipes by cuisine type, whether they were craving Indian, Chinese, Italian, or any other option, simplifying the process of finding what they wanted to cook.
+Engage with recipes by liking, commenting, and sharing. Provide feedback and chat about variations or tips with other users. Follow other users to stay updated on your favourite recipe contributors and any new dishes they post.
+
+We began this process by interviewing people and conducting a survey with international students, and with their answers, we started prototyping the display by drawing up sketches of how the display would appear. These sketches allowed us to imagine how users might move through the recipe choices, engage with the content, and interact with one another. We created various layouts, concentrating on the presentation of recipes, how users could engage with one another through likes and comments, and the functionality of the subscription feature.
+
+This first stage helped us understand how all these features could work together and what the user experience would be, paving the way for the digital prototype and collecting feedback for future enhancements.
+
+**Second Iteration**
+After sharing our initial concept, we got valuable feedback from our tutors that guided us into the next stage. They highlighted that we were attempting to combine too many components into a single system, which complicated our ability to concentrate on a particular user requirement. They suggested that we refine our focus to enhance the social and mobile concept of the design.
+
+Based on this feedback, we chose to concentrate on recipe sharing while introducing a new aspect with a communal pantry system. We maintained our main goal of creating a community through recipe sharing and, at the same time, addressed food waste by allowing students to share extra ingredients.
+
+The new pantry feature lets students keep ingredients they might not use before they go bad so others in the community can benefit from them. This encouraged a feeling of collaboration and accountability among the students. We chose to use two displays for this implementation:
+* _Kitchen Display:_ The kitchen display maintained the original idea of sharing recipes. Users could explore recipes, express their favourites, and save the ones they wanted to try out. We made the interaction easier by eliminating the comment and subscription system, enabling students to concentrate on the recipes.
+* _Pantry Display:_ A new display has been set up to manage the shared pantry. This display can help students organise and select ingredients, monitor the quantity available, and keep an eye on expiration dates. This setup made it simple for users to locate available ingredients and determine their requirements.
+
+We made basic sketches and then basic wireframes in Figma to show how users might engage with the recipe-sharing and pantry features. This allowed us to get ready for our upcoming stand-up meeting, where we showcased the refined focus and enhanced design approach.
+
+**Third Iteration**
+Following our second iteration, we got positive criticism from our tutors. They believed we were heading in the right direction with a focus on recipes and the shared pantry. They also mentioned that focusing only on a website might not completely push us to our limits. They motivated us to advance the project by adding a more practical hardware component.
+
+We considered this feedback and decided to reevaluate our approach. After discussing it as a group, we agreed to merge the recipe-sharing and pantry system into one website. This site is designed to help users find recipes and manage pantry items all in one place, ensuring a simple and user-friendly experience.
+
+We decided to add a technical aspect by simulating a room card-tapping system that mimics the experience of NFC. Since our team lacked significant experience in technology, we opted to use a Playground Circuit Express device for this part. 
+We used the colour detection system of the Playground Circuit Express to mimic the room card tap. We chose a coloured card rather than using actual NFC technology. When the Circuit Express recognised the card with a specific colour, it would mimic the action of opening the pantry.
+
+This approach allowed us to merge software and hardware components, leading to a more immersive and realistic experience for users. The project truly felt like a real-world simulation, combining a website's ease with the colour-detection system's hands-on experience.
+
+This version marked a transition from merely being a digital solution to something tangible and interactive, enabling users to engage with the pantry system more meaningfully. We were able to develop new skills and discover creative solutions despite our limited experience in hardware integration.
+
+**Final Iteration**
+We put everything together to show a working version of our project at the last trade show. The website and the fake room card-tapping device were both included in this. We aimed to show how these parts could work together to make a complete system for managing recipes and a shared pantry.
+
+We made an entire website that lets people look at recipes, keep track of pantry things, and choose or add ingredients. Everything was put on a straightforward platform, which made it easy for students to meet their food needs.
+The Playground Circuit Express's colour detection tool helped us make a system that worked like the room card tapping system. At the trade show, people could pick the coloured card with the room number to the Circuit Express, which would then act like the pantry door was unlocked. This added an interactive and fun part to our project, making it feel more like a real-world system.
+
+At the trade show, we used a clear shoe compartment to show the pantry with real fruits and veggies. This made it easy for people to imagine how the storage system could work. After tapping their room card, it lets them see what is inside and understand how users can pick out or store things.
+To make our presentation more interesting, we put together some promotional tools, which are:
+* A poster that showed off PantryShare's best features and benefits.
+* Give out flyers that explain the project and its goals in a few words.
+* A video trailer to get more people to join us at our table
+* We also chose to give out lollipops at the end as a fun little treat for people who came by our booth. This made it look more welcoming.
+
+All of our work went into this last version, which let us show you a fully live version of PantryShare. The project combined the website's ease of use with the room card simulation's engaging features to make it clear how it could work in real life. We wanted to show guests how PantryShare could make life easier for students who use shared kitchens in a clear and interesting way.

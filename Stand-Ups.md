@@ -70,6 +70,7 @@ Social concept:
 * Sharing recipes
 * Rating features
 * Comment section (i.e. the student who tried out the recipe left a comment)
+
 Mobile concept:
 * Used as a recipe while student's cooking in the kitchen
 * The recipe is shared among students within a student accommodation
@@ -129,7 +130,7 @@ Our website will be similar to this app in the future. The similarity is we have
 1. Create a sense of community by allowing users to share and save those recipes, making it easy for everyone to learn from each other's ethnicities.
 
 ### Interaction Flow
-As suggested by the teaching team, we tried to incorporate the Designing for Location Dependence Framework and we created three interaction flows that reflect each task in our design space:
+As suggested by the teaching team, we tried to incorporate the Designing for Location Dependence Framework, and we created three interaction flows that reflect each task in our design space:
 * Display on the kitchen table
 
 ![Display on Kitchen Table](https://github.com/madhul-chand/food-designers/blob/main/wiki_images/SU2%20-%20Display%20on%20Kitchen%20Table.png)
@@ -144,7 +145,7 @@ As suggested by the teaching team, we tried to incorporate the Designing for Loc
 
 ## Prototype
 ### Low Fidelity Interface
-We created the lo-fi interface for our design based on our current ideas using Figma based on our initial sketch but with some modifications due to the feedback and refinement of our concept design. This lo-fi design will be used for initial user research to gain user feedback before building the product. 
+We created the lo-fi interface for our design based on our current ideas using Figma based on our initial sketch but with some modifications due to the feedback and refinement of our concept design. This lo-fi design will be used for initial user research to gain user feedback before building the product. To see the full version, you can go to our [Figma](https://www.figma.com/design/E4nJzImR3yVPPPlH3uEiyU/DECO3500-FoodDesigners?node-id=44-99&t=StaLwghk75nXTjw3-1).
 
 ![Lo-fi interface](https://github.com/madhul-chand/food-designers/blob/main/wiki_images/Lo-fi%20interface%20for%20stand%20up%202.png)
 

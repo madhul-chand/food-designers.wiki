@@ -65,10 +65,10 @@ This element exists as a physical object where the users store the ingredients t
 
 # Task Allocation
 ## Roles
-1. Madhul Chand: Leader, Engineer, Designer, Developer
+1. Madhul Chand: Leader, Engineer, Designer, Developer, User tester
 1. Anabelle Emma Nardy: Engineer, Designer, Developer
 1. Sri Indriyani Diartiwi: Designer, Archivist
-1. YiLiang SUN: Designer, Developer
+1. YiLiang SUN: Designer
 
 ## Contribution
 Based on each stage, we listed our contribution, as shown in the image below.

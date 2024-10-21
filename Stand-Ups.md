@@ -177,6 +177,7 @@ We will use design walkthroughs and think-aloud in this early stage.
 9. Conclude this session. Thank them for the time and insights.
 
 **DESIGN WALKTHROUGH**
+
 What we want from this method is the interaction flow, missing details, UI layout, etc.
 We provide some tasks for participants to try out:
 1. Prepare the Figma prototype
@@ -259,6 +260,7 @@ User-Friendly Design:
 
 ### Building Prototype
 **Initial stage**
+
 In the initial version of PantryShare, our goal was to establish a platform where students could exchange their favourite recipes, allowing them to explore new dishes easily. We aimed to unite the community through food, allowing everyone to discover various cuisines and share their cooking experiences.
 
 The concept was to set up a digital display in the shared kitchen where users could easily browse recipes by cuisine type, whether they were craving Indian, Chinese, Italian, or any other option, simplifying the process of finding what they wanted to cook.
@@ -269,6 +271,7 @@ We began this process by interviewing people and conducting a survey with intern
 This first stage helped us understand how all these features could work together and what the user experience would be, paving the way for the digital prototype and collecting feedback for future enhancements.
 
 **Second Iteration**
+
 After sharing our initial concept, we got valuable feedback from our tutors that guided us into the next stage. They highlighted that we were attempting to combine too many components into a single system, which complicated our ability to concentrate on a particular user requirement. They suggested that we refine our focus to enhance the social and mobile concept of the design.
 
 Based on this feedback, we chose to concentrate on recipe sharing while introducing a new aspect with a communal pantry system. We maintained our main goal of creating a community through recipe sharing and, at the same time, addressed food waste by allowing students to share extra ingredients.
@@ -280,6 +283,7 @@ The new pantry feature lets students keep ingredients they might not use before 
 We made basic sketches and then basic wireframes in Figma to show how users might engage with the recipe-sharing and pantry features. This allowed us to get ready for our upcoming stand-up meeting, where we showcased the refined focus and enhanced design approach.
 
 **Third Iteration**
+
 Following our second iteration, we got positive criticism from our tutors. They believed we were heading in the right direction with a focus on recipes and the shared pantry. They also mentioned that focusing only on a website might not completely push us to our limits. They motivated us to advance the project by adding a more practical hardware component.
 
 We considered this feedback and decided to reevaluate our approach. After discussing it as a group, we agreed to merge the recipe-sharing and pantry system into one website. This site is designed to help users find recipes and manage pantry items all in one place, ensuring a simple and user-friendly experience.
@@ -292,6 +296,7 @@ This approach allowed us to merge software and hardware components, leading to a
 This version marked a transition from merely being a digital solution to something tangible and interactive, enabling users to engage with the pantry system more meaningfully. We were able to develop new skills and discover creative solutions despite our limited experience in hardware integration.
 
 **Final Iteration**
+
 We put everything together to show a working version of our project at the last trade show. The website and the fake room card-tapping device were both included in this. We aimed to show how these parts could work together to make a complete system for managing recipes and a shared pantry.
 
 We made an entire website that lets people look at recipes, keep track of pantry things, and choose or add ingredients. Everything was put on a straightforward platform, which made it easy for students to meet their food needs.

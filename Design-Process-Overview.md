@@ -1,4 +1,5 @@
 The visual aids of our design are available on this [poster](https://drive.google.com/file/d/1qaiWf6iXGB_O9KXABK5ihoDeOeRTtxRo/view?usp=sharing) and [video](https://youtu.be/Ig_84dFAPGA).
+
 We provide a [link to our prototype](https://github.com/madhul-chand/food-designers), including the instructions for deployment and usage.
 
 ***
